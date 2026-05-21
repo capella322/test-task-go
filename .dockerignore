@@ -1,0 +1,7 @@
+.git
+.gocache
+.idea
+.vscode
+postgres_data
+*.test
+coverage.out

@@ -1,0 +1,6 @@
+.gocache/
+.idea/
+.vscode/
+*.exe
+*.test
+coverage.out
